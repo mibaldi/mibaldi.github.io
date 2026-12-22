@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de privacidad · JARVIS</title>
+<style>
+  :root { color-scheme: light dark; --fondo:#0f1115; --texto:#e7e9ee; --suave:#9aa3b2; --acento:#5aa9ff; }
+  @media (prefers-color-scheme: light) { :root { --fondo:#fafafa; --texto:#16181d; --suave:#5b6270; --acento:#1d6fd8; } }
+  body { margin:0; background:var(--fondo); color:var(--texto); font:17px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width:720px; margin:0 auto; padding:56px 22px; }
+  h1 { font-size:1.8rem; margin:0 0 .2em; }
+  h2 { font-size:1.1rem; margin-top:2em; }
+  p.fecha, footer { color:var(--suave); font-size:.9rem; }
+  a { color:var(--acento); }
+  li { margin:.3em 0; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Política de privacidad de JARVIS</h1>
+  <p class="fecha">Última actualización: 22 de diciembre de 2026</p>
+
+  <h2>1. Qué es JARVIS</h2>
+  <p>JARVIS es un asistente personal de uso individual. Lo utiliza únicamente su propietario, en su propio ordenador. No es un servicio público, no admite registros de terceros y no tiene publicidad.</p>
+
+  <h2>2. Datos de Google a los que accede</h2>
+  <p>Solo con la autorización expresa del propietario, mediante el inicio de sesión de Google (OAuth), y siempre en modo de solo lectura:</p>
+  <ul>
+    <li><strong>Google Calendar</strong> (<code>calendar.readonly</code>): eventos próximos, para avisar de citas y preparar el resumen del día.</li>
+    <li><strong>Gmail</strong> (<code>gmail.readonly</code>): remitente, asunto y contenido de los mensajes recientes, para resumir el correo importante y detectar tareas o vencimientos.</li>
+    <li><strong>Google Drive</strong> (<code>drive.metadata.readonly</code>): nombre, tipo y fecha de los archivos, no su contenido, para localizar documentos.</li>
+  </ul>
+  <p>JARVIS no envía correos, no crea ni modifica eventos y no crea, modifica, comparte ni borra archivos.</p>
+
+  <h2>3. Cómo se usan y dónde se guardan</h2>
+  <ul>
+    <li>Los datos se procesan en el ordenador del propietario. Los permisos de acceso de Google se guardan allí, en ficheros que solo puede leer el usuario del sistema, nunca en este sitio web ni en ningún repositorio.</li>
+    <li>Para redactar resúmenes, JARVIS puede enviar fragmentos de esos datos al modelo de lenguaje que el propietario tiene contratado. Ese envío se hace solo para generar la respuesta que el propietario ha pedido.</li>
+    <li>JARVIS no vende datos, no los usa para publicidad, no los comparte con terceros y no los usa para entrenar modelos de inteligencia artificial.</li>
+    <li>Las personas no leen los datos, salvo el propio propietario o cuando lo exija la ley.</li>
+  </ul>
+
+  <h2>4. Uso limitado</h2>
+  <p>El uso que hace JARVIS de la información recibida de las API de Google cumple la
+  <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de datos de usuario de los servicios de las API de Google</a>,
+  incluidos los requisitos de uso limitado.</p>
+
+  <h2>5. Conservación y eliminación</h2>
+  <p>JARVIS no guarda copias completas del correo ni de los archivos. Solo conserva avisos y resúmenes breves en el ordenador del propietario, que puede borrarlos en cualquier momento.
+  El acceso se puede retirar desde JARVIS («Desconectar», que revoca el permiso y borra los permisos guardados) o desde
+  <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
+
+  <h2>6. Cambios</h2>
+  <p>Si esta política cambia, se actualizará en esta página con la fecha correspondiente.</p>
+
+  <footer><a href="./">Inicio</a> · © 2026 mibaldi.es</footer>
+</main>
+</body>
+</html>
